@@ -42,3 +42,6 @@ An end-to-end data analytics project focused on retail sales performance, custom
 Radhika Vadar
 
 MCA Graduate | Aspiring Data Analyst
+## Dashboard Preview
+
+![Retail Sales & Customer Intelligence Dashboard](dashboard.png)
